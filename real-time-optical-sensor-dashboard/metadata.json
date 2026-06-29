@@ -1,0 +1,6 @@
+{
+  "name": "Real-Time Optical Sensor Dashboard",
+  "description": "A real-time time-series visualization dashboard for an optical sensing system measuring laser power intensity with alert triggers and historical analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
